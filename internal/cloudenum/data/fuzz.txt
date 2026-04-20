@@ -1,0 +1,106 @@
+# Bucket/container suffixes. Order matters: high-signal names first (e.g. brand-data, brand-assets).
+
+# Data & content (first — patterns like godesi-data.s3.amazonaws.com must be generated early)
+data
+backup
+db
+assets
+static
+media
+cdn
+files
+
+# Environments
+prod
+staging
+dev
+qa
+uat
+preprod
+sandbox
+preview
+beta
+demo
+test
+
+# Content & CDN (rest)
+public
+private
+content
+uploads
+downloads
+images
+www
+
+# Data (extended)
+datalake
+analytics
+archive
+cache
+
+# API & edge
+api
+app
+gateway
+graphql
+
+# Ops & security
+logs
+audit
+monitoring
+secrets
+security
+
+# Cloud object storage patterns
+storage
+blob
+s3
+r2
+spaces
+aws
+
+# Infra & delivery
+terraform
+k8s
+helm
+build
+artifacts
+registry
+ci
+github
+
+# AI / data platforms
+ai
+llm
+ml
+rag
+vectors
+bedrock
+vertex-ai
+sagemaker
+snowflake
+supabase
+
+# Recent years
+2025
+2026
+
+# Version / index hints
+v1
+v2
+1
+2
+
+# Scope
+internal
+shared
+customer
+docs
+reports
+dr
+
+# Region hints
+useast
+eastus
+westus2
+eu
